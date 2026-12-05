@@ -1,0 +1,6 @@
+google-genai
+chromadb
+gradio
+networkx
+matplotlib
+pytest
