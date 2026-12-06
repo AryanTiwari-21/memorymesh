@@ -8,6 +8,19 @@ Logic is unchanged from the plain version; this file only adds a dark "neural me
 import datetime
 import inspect
 
+# Free-tier Gradio Spaces run on ZeroGPU, which refuses to start an app that declares no @spaces.GPU function
+# ("No @spaces.GPU function detected during startup"). MemoryMesh uses no GPU: Gemini runs through the API and the
+# resolver is plain Python/SQLite. This marker is never called, so it allocates no GPU time. The `spaces` package only
+# exists on Hugging Face, hence the ImportError guard (local/Colab runs skip it).
+try:
+    import spaces
+
+    @spaces.GPU(duration=1)
+    def _zerogpu_startup_marker():
+        return None
+except ImportError:
+    pass
+
 import chromadb
 import gradio as gr
 import matplotlib
