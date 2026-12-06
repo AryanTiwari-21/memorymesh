@@ -1,0 +1,17 @@
+{
+ "plain_rag": {
+  "n": 38,
+  "correct": 30,
+  "stale": 5
+ },
+ "memorymesh": {
+  "n": 38,
+  "correct": 36,
+  "stale": 2
+ },
+ "memorymesh_gold": {
+  "n": 38,
+  "correct": 38,
+  "stale": 0
+ }
+}

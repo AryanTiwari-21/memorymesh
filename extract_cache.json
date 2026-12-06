@@ -1,0 +1,2637 @@
+{
+ "gemini-3.5-flash-lite|2024-01-10|Server A runs Python 3.10 in prod.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2024-01-10"
+   }
+  ],
+  "latency_s": 1.5403500219999842,
+  "prompt_tokens": 216,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|2025-06-08|Migrated Server A to Python 3.12 last week. Prod is done.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "prod",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 3.165946982000605,
+  "prompt_tokens": 222,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|2025-06-09|Staging for Server A is still on 3.13 beta.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.13 beta",
+    "context": "staging",
+    "valid_from": "2025-06-09"
+   }
+  ],
+  "latency_s": 2.661406435999197,
+  "prompt_tokens": 219,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-10|Server A runs Python 3.10 in prod.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2024-01-10"
+   }
+  ],
+  "latency_s": 1.9301613150000776,
+  "prompt_tokens": 216,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-08|Migrated Server A to Python 3.12 last week. Prod is done.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "prod",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 4.400573668000106,
+  "prompt_tokens": 222,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-09|Staging for Server A is still on 3.13 beta.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.13 beta",
+    "context": "staging",
+    "valid_from": "2025-06-09"
+   }
+  ],
+  "latency_s": 3.311468813000829,
+  "prompt_tokens": 219,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-10|Server A runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-01-10"
+   }
+  ],
+  "latency_s": 1.1717786250001154,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|Server A is owned by Priya.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "owner",
+    "value": "Priya",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5018179810003858,
+  "prompt_tokens": 211,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Server A was migrated to Python 3.12 last night.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.6125588730001255,
+  "prompt_tokens": 218,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-07-01|Server A is now owned by Rahul.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "owner",
+    "value": "Rahul",
+    "context": "global",
+    "valid_from": "2025-07-01"
+   }
+  ],
+  "latency_s": 0.524913122000271,
+  "prompt_tokens": 212,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-08-01|Server A runs Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 1.5048592389998703,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-09-01|Server A is on Python 3.12.4.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12.4",
+    "context": "global",
+    "valid_from": "2025-09-01"
+   }
+  ],
+  "latency_s": 0.9605086779997691,
+  "prompt_tokens": 217,
+  "output_tokens": 77
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-09-10|In staging, Server A runs Python 3.13.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.13",
+    "context": "staging",
+    "valid_from": "2025-09-10"
+   }
+  ],
+  "latency_s": 1.5796389170000111,
+  "prompt_tokens": 217,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-10-01|I heard Server A might be on Python 3.9, not sure.": {
+  "facts": [],
+  "latency_s": 0.5318397429996367,
+  "prompt_tokens": 220,
+  "output_tokens": 9
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2023-05-01|In 2023 Server A ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-01-01"
+   }
+  ],
+  "latency_s": 1.4716454899999007,
+  "prompt_tokens": 219,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-05|Server B runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "Server B",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "global",
+    "valid_from": "2024-01-05"
+   }
+  ],
+  "latency_s": 0.7245343849999699,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-03-01|Server B was upgraded to Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server B",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.5594971559994519,
+  "prompt_tokens": 216,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|The Billing API is owned by Meera.": {
+  "facts": [
+   {
+    "subject": "Billing API",
+    "attribute": "owner",
+    "value": "Meera",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.6368074259999048,
+  "prompt_tokens": 213,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-04-01|Ownership of the Billing API moved to Karan.": {
+  "facts": [
+   {
+    "subject": "Billing API",
+    "attribute": "owner",
+    "value": "Karan",
+    "context": "global",
+    "valid_from": "2025-04-01"
+   }
+  ],
+  "latency_s": 0.5163430319998952,
+  "prompt_tokens": 213,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-03-01|Cache Cluster runs Redis 6.2.": {
+  "facts": [
+   {
+    "subject": "Cache Cluster",
+    "attribute": "redis_version",
+    "value": "6.2",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.5656732990000819,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-05-10|Cache Cluster was upgraded to Redis 7.2.": {
+  "facts": [
+   {
+    "subject": "Cache Cluster",
+    "attribute": "redis_version",
+    "value": "7.2",
+    "context": "global",
+    "valid_from": "2025-05-10"
+   }
+  ],
+  "latency_s": 0.5478662490004353,
+  "prompt_tokens": 215,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-15|Auth Service is deployed in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Auth Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-01-15"
+   }
+  ],
+  "latency_s": 0.546506073999808,
+  "prompt_tokens": 215,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-20|Auth Service now deploys in eu-west-1.": {
+  "facts": [
+   {
+    "subject": "Auth Service",
+    "attribute": "deployment_region",
+    "value": "eu-west-1",
+    "context": "global",
+    "valid_from": "2025-02-20"
+   }
+  ],
+  "latency_s": 0.6302985390002505,
+  "prompt_tokens": 216,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-04-01|Search Node has 4 replicas.": {
+  "facts": [
+   {
+    "subject": "Search Node",
+    "attribute": "replicas",
+    "value": "4",
+    "context": "global",
+    "valid_from": "2024-04-01"
+   }
+  ],
+  "latency_s": 0.4899866470004781,
+  "prompt_tokens": 211,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-10|Search Node was scaled to 8 replicas.": {
+  "facts": [
+   {
+    "subject": "Search Node",
+    "attribute": "replicas",
+    "value": "8",
+    "context": "global",
+    "valid_from": "2025-01-10"
+   }
+  ],
+  "latency_s": 0.5318528200004948,
+  "prompt_tokens": 213,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-06-01|Payment Gateway runs Node 16.": {
+  "facts": [
+   {
+    "subject": "Payment Gateway",
+    "attribute": "node_version",
+    "value": "16",
+    "context": "global",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 0.5272480670000732,
+  "prompt_tokens": 212,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Payment Gateway moved to Node 20.": {
+  "facts": [
+   {
+    "subject": "Payment Gateway",
+    "attribute": "runtime_version",
+    "value": "Node 20",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.7866128959994967,
+  "prompt_tokens": 213,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-01|Gateway Proxy runs Node 14.": {
+  "facts": [
+   {
+    "subject": "Gateway Proxy",
+    "attribute": "node_version",
+    "value": "14",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.4820195100001001,
+  "prompt_tokens": 212,
+  "output_tokens": 49
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Gateway Proxy was upgraded to Node 22.": {
+  "facts": [
+   {
+    "subject": "Gateway Proxy",
+    "attribute": "node_version",
+    "value": "22",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.8669438240003728,
+  "prompt_tokens": 214,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-05-01|Server C runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server C",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-05-01"
+   }
+  ],
+  "latency_s": 0.4670886209996752,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|Server C runs Python 3.11.8 after patching.": {
+  "facts": [
+   {
+    "subject": "Server C",
+    "attribute": "python_version",
+    "value": "3.11.8",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5253476779998891,
+  "prompt_tokens": 218,
+  "output_tokens": 53
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-03-01|Reporting DB runs Postgres 14.": {
+  "facts": [
+   {
+    "subject": "Reporting DB",
+    "attribute": "database_version",
+    "value": "Postgres 14",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.5151904869999271,
+  "prompt_tokens": 212,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-03-01|Reporting DB is on Postgres 14.10.": {
+  "facts": [
+   {
+    "subject": "Reporting DB",
+    "attribute": "database_version",
+    "value": "14.10",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   },
+   {
+    "subject": "Reporting DB",
+    "attribute": "database_type",
+    "value": "Postgres",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.7668366729994887,
+  "prompt_tokens": 216,
+  "output_tokens": 137
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|Web Frontend uses Node 18.": {
+  "facts": [
+   {
+    "subject": "Web Frontend",
+    "attribute": "node_version",
+    "value": "18",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.6395544990000417,
+  "prompt_tokens": 212,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|Web Frontend uses Node 18.19.0.": {
+  "facts": [
+   {
+    "subject": "Web Frontend",
+    "attribute": "node_version",
+    "value": "18.19.0",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5649338780003745,
+  "prompt_tokens": 217,
+  "output_tokens": 78
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-08-01|Mobile App is on version 2.4.": {
+  "facts": [
+   {
+    "subject": "Mobile App",
+    "attribute": "version",
+    "value": "2.4",
+    "context": "global",
+    "valid_from": "2024-08-01"
+   }
+  ],
+  "latency_s": 0.6417826910001168,
+  "prompt_tokens": 214,
+  "output_tokens": 72
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-08-01|Mobile App is on version 2.4.1.": {
+  "facts": [
+   {
+    "subject": "Mobile App",
+    "attribute": "version",
+    "value": "2.4.1",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 0.5023561979996884,
+  "prompt_tokens": 216,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-03-01|Batch Worker runs Java 17.": {
+  "facts": [
+   {
+    "subject": "Batch Worker",
+    "attribute": "java_version",
+    "value": "17",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.7931419059996188,
+  "prompt_tokens": 212,
+  "output_tokens": 49
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-03-01|Batch Worker runs Java 17.0.9.": {
+  "facts": [
+   {
+    "subject": "Batch Worker",
+    "attribute": "java_version",
+    "value": "17.0.9",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.5691545489999044,
+  "prompt_tokens": 216,
+  "output_tokens": 77
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|In prod, Server D runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server D",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.4754242600001817,
+  "prompt_tokens": 217,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-05|In staging, Server D runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server D",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "staging",
+    "valid_from": "2025-01-05"
+   }
+  ],
+  "latency_s": 0.5585405649999302,
+  "prompt_tokens": 217,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|In prod, Queue Service runs in us-east-1.": {
+  "facts": [
+   {
+    "subject": "Queue Service",
+    "attribute": "region",
+    "value": "us-east-1",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5052733809998244,
+  "prompt_tokens": 217,
+  "output_tokens": 50
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-02|In staging, Queue Service runs in us-west-2.": {
+  "facts": [
+   {
+    "subject": "Queue Service",
+    "attribute": "region",
+    "value": "us-west-2",
+    "context": "staging",
+    "valid_from": "2025-01-02"
+   }
+  ],
+  "latency_s": 0.5203561569996964,
+  "prompt_tokens": 217,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|In staging, Log Shipper is on version 5.1.": {
+  "facts": [
+   {
+    "subject": "Log Shipper",
+    "attribute": "version",
+    "value": "5.1",
+    "context": "staging",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.7530296840004667,
+  "prompt_tokens": 218,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-02|In prod, Log Shipper is on version 4.9.": {
+  "facts": [
+   {
+    "subject": "Log Shipper",
+    "attribute": "version",
+    "value": "4.9",
+    "context": "prod",
+    "valid_from": "2025-02-02"
+   }
+  ],
+  "latency_s": 0.8646690529994885,
+  "prompt_tokens": 218,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|In prod, Report Service is owned by Ishaan.": {
+  "facts": [
+   {
+    "subject": "Report Service",
+    "attribute": "owner",
+    "value": "Ishaan",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5465462280008069,
+  "prompt_tokens": 215,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-03|In dev, Report Service is owned by Tara.": {
+  "facts": [
+   {
+    "subject": "Report Service",
+    "attribute": "owner",
+    "value": "Tara",
+    "context": "dev",
+    "valid_from": "2025-01-03"
+   }
+  ],
+  "latency_s": 0.5272234070007471,
+  "prompt_tokens": 214,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-01|In prod, Cron Box runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "prod",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.5741814189996148,
+  "prompt_tokens": 216,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-06-01|In staging, Cron Box runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "staging",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 0.4919305239991445,
+  "prompt_tokens": 217,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-03-01|In prod, Cron Box was upgraded to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.5439367829994808,
+  "prompt_tokens": 219,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Server E runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server E",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.47715088600034505,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2023-03-15|Per the 2023-03-15 audit, Server E ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server E",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-03-15"
+   }
+  ],
+  "latency_s": 0.5452517309995528,
+  "prompt_tokens": 228,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-03-01|DNS Service is owned by Vikram.": {
+  "facts": [
+   {
+    "subject": "DNS Service",
+    "attribute": "owner",
+    "value": "Vikram",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.6694630649999453,
+  "prompt_tokens": 211,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2022-09-01|On 2022-09-01 the owner of DNS Service was Nisha.": {
+  "facts": [
+   {
+    "subject": "DNS Service",
+    "attribute": "owner",
+    "value": "Nisha",
+    "context": "global",
+    "valid_from": "2022-09-01"
+   }
+  ],
+  "latency_s": 0.7197602699998242,
+  "prompt_tokens": 224,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-04-01|Build Agent is on Go 1.22.": {
+  "facts": [
+   {
+    "subject": "Build Agent",
+    "attribute": "go_version",
+    "value": "1.22",
+    "context": "global",
+    "valid_from": "2025-04-01"
+   }
+  ],
+  "latency_s": 0.7374703519999457,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-10|Audit dated 2024-02-10: Build Agent was on Go 1.19.": {
+  "facts": [
+   {
+    "subject": "Build Agent",
+    "attribute": "go_version",
+    "value": "1.19",
+    "context": "global",
+    "valid_from": "2024-02-10"
+   }
+  ],
+  "latency_s": 1.8145310919990152,
+  "prompt_tokens": 229,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-05-01|Edge Proxy is in ap-southeast-1.": {
+  "facts": [
+   {
+    "subject": "Edge Proxy",
+    "attribute": "region",
+    "value": "ap-southeast-1",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 3.72586204900108,
+  "prompt_tokens": 214,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2023-11-20|Edge Proxy was in eu-central-1 as of 2023-11-20.": {
+  "facts": [
+   {
+    "subject": "Edge Proxy",
+    "attribute": "region",
+    "value": "eu-central-1",
+    "context": "global",
+    "valid_from": "2023-11-20"
+   }
+  ],
+  "latency_s": 4.3424051419988245,
+  "prompt_tokens": 227,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|Scheduler runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Scheduler",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 4.33577154699924,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-15|The 2024-01-15 inventory shows Scheduler on Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Scheduler",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-01-15"
+   }
+  ],
+  "latency_s": 4.507968884001457,
+  "prompt_tokens": 227,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Server F runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server F",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.30575342299926,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Server F runs Python 3.7.": {
+  "facts": [
+   {
+    "subject": "Server F",
+    "attribute": "python_version",
+    "value": "3.7",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 4.748660909999671,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Ticketing System is owned by Anita.": {
+  "facts": [
+   {
+    "subject": "Ticketing System",
+    "attribute": "owner",
+    "value": "Anita",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.33586943499904,
+  "prompt_tokens": 212,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-07-01|Ticketing System is owned by Rohan.": {
+  "facts": [
+   {
+    "subject": "Ticketing System",
+    "attribute": "owner",
+    "value": "Rohan",
+    "context": "global",
+    "valid_from": "2025-07-01"
+   }
+  ],
+  "latency_s": 4.587757688999773,
+  "prompt_tokens": 212,
+  "output_tokens": 72
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Metrics DB runs Postgres 15.": {
+  "facts": [
+   {
+    "subject": "Metrics DB",
+    "attribute": "database_version",
+    "value": "Postgres 15",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.2560251760005485,
+  "prompt_tokens": 212,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-08-01|Metrics DB runs Postgres 12.": {
+  "facts": [
+   {
+    "subject": "Metrics DB",
+    "attribute": "database_engine",
+    "value": "Postgres 12",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 4.81195525899966,
+  "prompt_tokens": 212,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Mail Relay is in us-east-2.": {
+  "facts": [
+   {
+    "subject": "Mail Relay",
+    "attribute": "region",
+    "value": "us-east-2",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.266727956999603,
+  "prompt_tokens": 214,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-09-01|Mail Relay is in sa-east-1.": {
+  "facts": [
+   {
+    "subject": "Mail Relay",
+    "attribute": "region",
+    "value": "sa-east-1",
+    "context": "global",
+    "valid_from": "2025-09-01"
+   }
+  ],
+  "latency_s": 4.331170174998988,
+  "prompt_tokens": 214,
+  "output_tokens": 50
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-01|Server G runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server G",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 9.26443603700136,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-06-01|Server G is on Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server G",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 4.524648831000377,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-01|Wiki Service is owned by Farah.": {
+  "facts": [
+   {
+    "subject": "Wiki Service",
+    "attribute": "owner",
+    "value": "Farah",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 4.43516432800061,
+  "prompt_tokens": 211,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-09-01|Farah owns the Wiki Service.": {
+  "facts": [
+   {
+    "subject": "Wiki Service",
+    "attribute": "owner",
+    "value": "Farah",
+    "context": "global",
+    "valid_from": "2024-09-01"
+   }
+  ],
+  "latency_s": 4.606773188999796,
+  "prompt_tokens": 210,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|Notification Service is deployed in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Notification Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 4.210068590999072,
+  "prompt_tokens": 215,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-10-01|Notification Service runs in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Notification Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-10-01"
+   }
+  ],
+  "latency_s": 4.55516544099919,
+  "prompt_tokens": 214,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-04-01|Payments DB runs Postgres 16.": {
+  "facts": [
+   {
+    "subject": "Payments DB",
+    "attribute": "database_engine",
+    "value": "Postgres 16",
+    "context": "global",
+    "valid_from": "2024-04-01"
+   }
+  ],
+  "latency_s": 4.496983832999831,
+  "prompt_tokens": 212,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Payments DB is on Postgres 16.": {
+  "facts": [
+   {
+    "subject": "Payments DB",
+    "attribute": "database_version",
+    "value": "Postgres 16",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.645357660001537,
+  "prompt_tokens": 213,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|srv-h runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "srv-h",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 5.2544145840001875,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-05-01|Server H was migrated to Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server H",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 3.578196290000051,
+  "prompt_tokens": 216,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|billing-svc is owned by Dev.": {
+  "facts": [
+   {
+    "subject": "billing-svc",
+    "attribute": "owner",
+    "value": "Dev",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 4.434428881000713,
+  "prompt_tokens": 212,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-05-01|Billing Service is now owned by Sara.": {
+  "facts": [
+   {
+    "subject": "Billing Service",
+    "attribute": "owner",
+    "value": "Sara",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 4.69824120299927,
+  "prompt_tokens": 212,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|kv-store is deployed in us-west-1.": {
+  "facts": [
+   {
+    "subject": "kv-store",
+    "attribute": "region",
+    "value": "us-west-1",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 4.432825972000501,
+  "prompt_tokens": 216,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-05-01|Key Value Store moved to us-east-1.": {
+  "facts": [
+   {
+    "subject": "Key Value Store",
+    "attribute": "region",
+    "value": "us-east-1",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 4.308286699999371,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-10-01|I think Server I might be on Python 3.6, not sure.": {
+  "facts": [],
+  "latency_s": 4.463026101000651,
+  "prompt_tokens": 220,
+  "output_tokens": 9
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-10-02|Maybe the Cache Tier is owned by Zoya? Not certain.": {
+  "facts": [],
+  "latency_s": 4.46237106999979,
+  "prompt_tokens": 217,
+  "output_tokens": 9
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-01-01|Server J runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server J",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 4.633260479000455,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Server J runs Python 3.1.": {
+  "facts": [
+   {
+    "subject": "Server J",
+    "attribute": "python_version",
+    "value": "3.1",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.423116044999915,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2023-02-01|Server K runs Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-02-01"
+   }
+  ],
+  "latency_s": 1.120743309998943,
+  "prompt_tokens": 213,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|Server K moved to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 4.271489510998435,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|Server K moved to Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 4.530940923999879,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-02-01|Server L runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 4.247315885999342,
+  "prompt_tokens": 214,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2023-02-01|Audit dated 2023-02-01: Server L ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-02-01"
+   }
+  ],
+  "latency_s": 4.417409294999743,
+  "prompt_tokens": 227,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2024-02-01|Server L moved to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 5.148839031000534,
+  "prompt_tokens": 215,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Server M is owned by Leela.": {
+  "facts": [
+   {
+    "subject": "Server M",
+    "attribute": "owner",
+    "value": "Leela",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 4.125399865999498,
+  "prompt_tokens": 212,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Server M is owned by Omar.": {
+  "facts": [
+   {
+    "subject": "Server M",
+    "attribute": "owner",
+    "value": "Omar",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 18.594197284000984,
+  "prompt_tokens": 211,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-01-01|Server N is in eu-north-1.": {
+  "facts": [
+   {
+    "subject": "Server N",
+    "attribute": "region",
+    "value": "eu-north-1",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5946249579992582,
+  "prompt_tokens": 214,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|fe7bb796|2025-06-01|Server N moved to eu-west-3.": {
+  "facts": [
+   {
+    "subject": "Server N",
+    "attribute": "region",
+    "value": "eu-west-3",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 4.956360969999878,
+  "prompt_tokens": 214,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-10|Server A runs Python 3.10 in prod.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2024-01-10"
+   }
+  ],
+  "latency_s": 0.9142894440010423,
+  "prompt_tokens": 330,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-08|Migrated Server A to Python 3.12 last week. Prod is done.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "prod",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.4626921389990457,
+  "prompt_tokens": 336,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-09|Staging for Server A is still on 3.13 beta.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "version",
+    "value": "3.13 beta",
+    "context": "staging",
+    "valid_from": "2025-06-09"
+   }
+  ],
+  "latency_s": 0.5291777399997954,
+  "prompt_tokens": 333,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-10|Server A runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-01-10"
+   }
+  ],
+  "latency_s": 0.5778364069992676,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|Server A is owned by Priya.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "owner",
+    "value": "Priya",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5801515960010875,
+  "prompt_tokens": 325,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Server A was migrated to Python 3.12 last night.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-05-31"
+   }
+  ],
+  "latency_s": 0.65563384699999,
+  "prompt_tokens": 332,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-07-01|Server A is now owned by Rahul.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "owner",
+    "value": "Rahul",
+    "context": "global",
+    "valid_from": "2025-07-01"
+   }
+  ],
+  "latency_s": 0.8468014450008923,
+  "prompt_tokens": 326,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-08-01|Server A runs Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 0.8527035700008128,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-09-01|Server A is on Python 3.12.4.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.12.4",
+    "context": "global",
+    "valid_from": "2025-09-01"
+   }
+  ],
+  "latency_s": 0.6450980320005328,
+  "prompt_tokens": 331,
+  "output_tokens": 77
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-09-10|In staging, Server A runs Python 3.13.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.13",
+    "context": "staging",
+    "valid_from": "2025-09-10"
+   }
+  ],
+  "latency_s": 0.9292157990003034,
+  "prompt_tokens": 331,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-10-01|I heard Server A might be on Python 3.9, not sure.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "global",
+    "valid_from": "2025-10-01"
+   }
+  ],
+  "latency_s": 0.6347025020004367,
+  "prompt_tokens": 334,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2023-05-01|In 2023 Server A ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-01-01"
+   }
+  ],
+  "latency_s": 0.6519120330012811,
+  "prompt_tokens": 333,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-05|Server B runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "Server B",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "global",
+    "valid_from": "2024-01-05"
+   }
+  ],
+  "latency_s": 0.8623815449991525,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-03-01|Server B was upgraded to Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server B",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.7455162309997831,
+  "prompt_tokens": 330,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|The Billing API is owned by Meera.": {
+  "facts": [
+   {
+    "subject": "Billing API",
+    "attribute": "owner",
+    "value": "Meera",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.7549571609997656,
+  "prompt_tokens": 327,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-04-01|Ownership of the Billing API moved to Karan.": {
+  "facts": [
+   {
+    "subject": "Billing API",
+    "attribute": "owner",
+    "value": "Karan",
+    "context": "global",
+    "valid_from": "2025-04-01"
+   }
+  ],
+  "latency_s": 0.5401332289984566,
+  "prompt_tokens": 327,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-03-01|Cache Cluster runs Redis 6.2.": {
+  "facts": [
+   {
+    "subject": "Cache Cluster",
+    "attribute": "redis_version",
+    "value": "6.2",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.6872132729986333,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-05-10|Cache Cluster was upgraded to Redis 7.2.": {
+  "facts": [
+   {
+    "subject": "Cache Cluster",
+    "attribute": "redis_version",
+    "value": "7.2",
+    "context": "global",
+    "valid_from": "2025-05-10"
+   }
+  ],
+  "latency_s": 0.726466303000052,
+  "prompt_tokens": 329,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-15|Auth Service is deployed in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Auth Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-01-15"
+   }
+  ],
+  "latency_s": 0.6057977139989816,
+  "prompt_tokens": 329,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-20|Auth Service now deploys in eu-west-1.": {
+  "facts": [
+   {
+    "subject": "Auth Service",
+    "attribute": "region",
+    "value": "eu-west-1",
+    "context": "global",
+    "valid_from": "2025-02-20"
+   }
+  ],
+  "latency_s": 0.7359851910005091,
+  "prompt_tokens": 330,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-04-01|Search Node has 4 replicas.": {
+  "facts": [
+   {
+    "subject": "Search Node",
+    "attribute": "replicas",
+    "value": "4",
+    "context": "global",
+    "valid_from": "2024-04-01"
+   }
+  ],
+  "latency_s": 0.8097591890000331,
+  "prompt_tokens": 325,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-10|Search Node was scaled to 8 replicas.": {
+  "facts": [
+   {
+    "subject": "Search Node",
+    "attribute": "replicas",
+    "value": "8",
+    "context": "global",
+    "valid_from": "2025-01-10"
+   }
+  ],
+  "latency_s": 1.1214202780010964,
+  "prompt_tokens": 327,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-06-01|Payment Gateway runs Node 16.": {
+  "facts": [
+   {
+    "subject": "Payment Gateway",
+    "attribute": "node_version",
+    "value": "16",
+    "context": "global",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 0.6211406690017611,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Payment Gateway moved to Node 20.": {
+  "facts": [
+   {
+    "subject": "Payment Gateway",
+    "attribute": "node_version",
+    "value": "20",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.5517888089998451,
+  "prompt_tokens": 327,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-01|Gateway Proxy runs Node 14.": {
+  "facts": [
+   {
+    "subject": "Gateway Proxy",
+    "attribute": "node_version",
+    "value": "14",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.6843648319991189,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Gateway Proxy was upgraded to Node 22.": {
+  "facts": [
+   {
+    "subject": "Gateway Proxy",
+    "attribute": "node_version",
+    "value": "22",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.6267684280010144,
+  "prompt_tokens": 328,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-05-01|Server C runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server C",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-05-01"
+   }
+  ],
+  "latency_s": 0.5322678419997828,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|Server C runs Python 3.11.8 after patching.": {
+  "facts": [
+   {
+    "subject": "Server C",
+    "attribute": "python_version",
+    "value": "3.11.8",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5556532070004323,
+  "prompt_tokens": 332,
+  "output_tokens": 77
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-03-01|Reporting DB runs Postgres 14.": {
+  "facts": [
+   {
+    "subject": "Reporting DB",
+    "attribute": "postgres_version",
+    "value": "14",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.5323621410007036,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-03-01|Reporting DB is on Postgres 14.10.": {
+  "facts": [
+   {
+    "subject": "Reporting DB",
+    "attribute": "postgres_version",
+    "value": "14.10",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.566964009000003,
+  "prompt_tokens": 330,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|Web Frontend uses Node 18.": {
+  "facts": [
+   {
+    "subject": "Web Frontend",
+    "attribute": "node_version",
+    "value": "18",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5423500619999686,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|Web Frontend uses Node 18.19.0.": {
+  "facts": [
+   {
+    "subject": "Web Frontend",
+    "attribute": "node_version",
+    "value": "18.19.0",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5170771150005748,
+  "prompt_tokens": 331,
+  "output_tokens": 78
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-08-01|Mobile App is on version 2.4.": {
+  "facts": [
+   {
+    "subject": "Mobile App",
+    "attribute": "mobile_app_version",
+    "value": "2.4",
+    "context": "global",
+    "valid_from": "2024-08-01"
+   }
+  ],
+  "latency_s": 0.6404165999992983,
+  "prompt_tokens": 328,
+  "output_tokens": 76
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-08-01|Mobile App is on version 2.4.1.": {
+  "facts": [
+   {
+    "subject": "Mobile App",
+    "attribute": "mobile_app_version",
+    "value": "2.4.1",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 0.550209092998557,
+  "prompt_tokens": 330,
+  "output_tokens": 78
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-03-01|Batch Worker runs Java 17.": {
+  "facts": [
+   {
+    "subject": "Batch Worker",
+    "attribute": "java_version",
+    "value": "17",
+    "context": "global",
+    "valid_from": "2024-03-01"
+   }
+  ],
+  "latency_s": 0.5480294919998414,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-03-01|Batch Worker runs Java 17.0.9.": {
+  "facts": [
+   {
+    "subject": "Batch Worker",
+    "attribute": "java_version",
+    "value": "17.0.9",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.6043857599997864,
+  "prompt_tokens": 330,
+  "output_tokens": 77
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|In prod, Server D runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server D",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5169070179999835,
+  "prompt_tokens": 331,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-05|In staging, Server D runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server D",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "staging",
+    "valid_from": "2025-01-05"
+   }
+  ],
+  "latency_s": 0.5871064380007738,
+  "prompt_tokens": 331,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|In prod, Queue Service runs in us-east-1.": {
+  "facts": [
+   {
+    "subject": "Queue Service",
+    "attribute": "region",
+    "value": "us-east-1",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.6071596209985728,
+  "prompt_tokens": 331,
+  "output_tokens": 50
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-02|In staging, Queue Service runs in us-west-2.": {
+  "facts": [
+   {
+    "subject": "Queue Service",
+    "attribute": "region",
+    "value": "us-west-2",
+    "context": "staging",
+    "valid_from": "2025-01-02"
+   }
+  ],
+  "latency_s": 0.5518600430004881,
+  "prompt_tokens": 331,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|In staging, Log Shipper is on version 5.1.": {
+  "facts": [
+   {
+    "subject": "Log Shipper",
+    "attribute": "log_shipper_version",
+    "value": "5.1",
+    "context": "staging",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5068353560000105,
+  "prompt_tokens": 332,
+  "output_tokens": 78
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-02|In prod, Log Shipper is on version 4.9.": {
+  "facts": [
+   {
+    "subject": "Log Shipper",
+    "attribute": "log_shipper_version",
+    "value": "4.9",
+    "context": "prod",
+    "valid_from": "2025-02-02"
+   }
+  ],
+  "latency_s": 0.5187428549998003,
+  "prompt_tokens": 332,
+  "output_tokens": 78
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|In prod, Report Service is owned by Ishaan.": {
+  "facts": [
+   {
+    "subject": "Report Service",
+    "attribute": "owner",
+    "value": "Ishaan",
+    "context": "prod",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5019427410006756,
+  "prompt_tokens": 329,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-03|In dev, Report Service is owned by Tara.": {
+  "facts": [
+   {
+    "subject": "Report Service",
+    "attribute": "owner",
+    "value": "Tara",
+    "context": "dev",
+    "valid_from": "2025-01-03"
+   }
+  ],
+  "latency_s": 0.5175701980006124,
+  "prompt_tokens": 328,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-01|In prod, Cron Box runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "prod",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.5382733719998214,
+  "prompt_tokens": 330,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-06-01|In staging, Cron Box runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "staging",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 0.7150091849998716,
+  "prompt_tokens": 331,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-03-01|In prod, Cron Box was upgraded to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Cron Box",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "prod",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.7109363679992384,
+  "prompt_tokens": 333,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Server E runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server E",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.7260815589997947,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2023-03-15|Per the 2023-03-15 audit, Server E ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server E",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-03-15"
+   }
+  ],
+  "latency_s": 0.6451268509990769,
+  "prompt_tokens": 342,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-03-01|DNS Service is owned by Vikram.": {
+  "facts": [
+   {
+    "subject": "DNS Service",
+    "attribute": "owner",
+    "value": "Vikram",
+    "context": "global",
+    "valid_from": "2025-03-01"
+   }
+  ],
+  "latency_s": 0.5057030179996218,
+  "prompt_tokens": 325,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2022-09-01|On 2022-09-01 the owner of DNS Service was Nisha.": {
+  "facts": [
+   {
+    "subject": "DNS Service",
+    "attribute": "owner",
+    "value": "Nisha",
+    "context": "global",
+    "valid_from": "2022-09-01"
+   }
+  ],
+  "latency_s": 0.5002396859999862,
+  "prompt_tokens": 338,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-04-01|Build Agent is on Go 1.22.": {
+  "facts": [
+   {
+    "subject": "Build Agent",
+    "attribute": "go_version",
+    "value": "1.22",
+    "context": "global",
+    "valid_from": "2025-04-01"
+   }
+  ],
+  "latency_s": 0.5148568799995701,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-10|Audit dated 2024-02-10: Build Agent was on Go 1.19.": {
+  "facts": [
+   {
+    "subject": "Build Agent",
+    "attribute": "go_version",
+    "value": "1.19",
+    "context": "global",
+    "valid_from": "2024-02-10"
+   }
+  ],
+  "latency_s": 0.46098146199983603,
+  "prompt_tokens": 343,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-05-01|Edge Proxy is in ap-southeast-1.": {
+  "facts": [
+   {
+    "subject": "Edge Proxy",
+    "attribute": "region",
+    "value": "ap-southeast-1",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 0.5760999439989973,
+  "prompt_tokens": 328,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2023-11-20|Edge Proxy was in eu-central-1 as of 2023-11-20.": {
+  "facts": [
+   {
+    "subject": "Edge Proxy",
+    "attribute": "region",
+    "value": "eu-central-1",
+    "context": "global",
+    "valid_from": "2023-11-20"
+   }
+  ],
+  "latency_s": 0.5264107509992755,
+  "prompt_tokens": 341,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|Scheduler runs Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Scheduler",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5502163139990444,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-15|The 2024-01-15 inventory shows Scheduler on Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Scheduler",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-01-15"
+   }
+  ],
+  "latency_s": 0.514641316000052,
+  "prompt_tokens": 341,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Server F runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server F",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.42068937399926654,
+  "prompt_tokens": 328,
+  "output_tokens": 51
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Server F runs Python 3.7.": {
+  "facts": [
+   {
+    "subject": "Server F",
+    "attribute": "python_version",
+    "value": "3.7",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.6024444290014799,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Ticketing System is owned by Anita.": {
+  "facts": [
+   {
+    "subject": "Ticketing System",
+    "attribute": "owner",
+    "value": "Anita",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.7238605290003761,
+  "prompt_tokens": 326,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-07-01|Ticketing System is owned by Rohan.": {
+  "facts": [
+   {
+    "subject": "Ticketing System",
+    "attribute": "owner",
+    "value": "Rohan",
+    "context": "global",
+    "valid_from": "2025-07-01"
+   }
+  ],
+  "latency_s": 0.5821245890001592,
+  "prompt_tokens": 326,
+  "output_tokens": 72
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Metrics DB runs Postgres 15.": {
+  "facts": [
+   {
+    "subject": "Metrics DB",
+    "attribute": "postgres_version",
+    "value": "15",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.6991214950012363,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-08-01|Metrics DB runs Postgres 12.": {
+  "facts": [
+   {
+    "subject": "Metrics DB",
+    "attribute": "postgres_version",
+    "value": "12",
+    "context": "global",
+    "valid_from": "2025-08-01"
+   }
+  ],
+  "latency_s": 0.5296312659993418,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Mail Relay is in us-east-2.": {
+  "facts": [
+   {
+    "subject": "Mail Relay",
+    "attribute": "region",
+    "value": "us-east-2",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5212081910012785,
+  "prompt_tokens": 328,
+  "output_tokens": 50
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-09-01|Mail Relay is in sa-east-1.": {
+  "facts": [
+   {
+    "subject": "Mail Relay",
+    "attribute": "region",
+    "value": "sa-east-1",
+    "context": "global",
+    "valid_from": "2025-09-01"
+   }
+  ],
+  "latency_s": 0.5970043760007684,
+  "prompt_tokens": 328,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-01|Server G runs Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server G",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.5102177150001808,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-06-01|Server G is on Python 3.11.": {
+  "facts": [
+   {
+    "subject": "Server G",
+    "attribute": "python_version",
+    "value": "3.11",
+    "context": "global",
+    "valid_from": "2024-06-01"
+   }
+  ],
+  "latency_s": 0.5376911500006827,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-01|Wiki Service is owned by Farah.": {
+  "facts": [
+   {
+    "subject": "Wiki Service",
+    "attribute": "owner",
+    "value": "Farah",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.5364564719984628,
+  "prompt_tokens": 325,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-09-01|Farah owns the Wiki Service.": {
+  "facts": [
+   {
+    "subject": "Wiki Service",
+    "attribute": "owner",
+    "value": "Farah",
+    "context": "global",
+    "valid_from": "2024-09-01"
+   }
+  ],
+  "latency_s": 0.5098408449994167,
+  "prompt_tokens": 324,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|Notification Service is deployed in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Notification Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5235896980011603,
+  "prompt_tokens": 329,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-10-01|Notification Service runs in ap-south-1.": {
+  "facts": [
+   {
+    "subject": "Notification Service",
+    "attribute": "region",
+    "value": "ap-south-1",
+    "context": "global",
+    "valid_from": "2024-10-01"
+   }
+  ],
+  "latency_s": 0.449631887000578,
+  "prompt_tokens": 328,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-04-01|Payments DB runs Postgres 16.": {
+  "facts": [
+   {
+    "subject": "Payments DB",
+    "attribute": "postgres_version",
+    "value": "16",
+    "context": "global",
+    "valid_from": "2024-04-01"
+   }
+  ],
+  "latency_s": 0.6001521910002339,
+  "prompt_tokens": 326,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Payments DB is on Postgres 16.": {
+  "facts": [
+   {
+    "subject": "Payments DB",
+    "attribute": "postgres_version",
+    "value": "16",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.7715340419999848,
+  "prompt_tokens": 327,
+  "output_tokens": 73
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|srv-h runs Python 3.9.": {
+  "facts": [
+   {
+    "subject": "srv-h",
+    "attribute": "python_version",
+    "value": "3.9",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.492427683000642,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-05-01|Server H was migrated to Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server H",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 0.815551988000152,
+  "prompt_tokens": 330,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|billing-svc is owned by Dev.": {
+  "facts": [
+   {
+    "subject": "billing-svc",
+    "attribute": "owner",
+    "value": "Dev",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.4264150589988276,
+  "prompt_tokens": 326,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-05-01|Billing Service is now owned by Sara.": {
+  "facts": [
+   {
+    "subject": "Billing Service",
+    "attribute": "owner",
+    "value": "Sara",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 0.4912431529992318,
+  "prompt_tokens": 326,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|kv-store is deployed in us-west-1.": {
+  "facts": [
+   {
+    "subject": "kv-store",
+    "attribute": "region",
+    "value": "us-west-1",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5569376859984914,
+  "prompt_tokens": 330,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-05-01|Key Value Store moved to us-east-1.": {
+  "facts": [
+   {
+    "subject": "Key Value Store",
+    "attribute": "region",
+    "value": "us-east-1",
+    "context": "global",
+    "valid_from": "2025-05-01"
+   }
+  ],
+  "latency_s": 0.5645944819989381,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-10-01|I think Server I might be on Python 3.6, not sure.": {
+  "facts": [
+   {
+    "subject": "Server I",
+    "attribute": "python_version",
+    "value": "3.6",
+    "context": "global",
+    "valid_from": "2025-10-01"
+   }
+  ],
+  "latency_s": 0.8973620260003372,
+  "prompt_tokens": 334,
+  "output_tokens": 68
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-10-02|Maybe the Cache Tier is owned by Zoya? Not certain.": {
+  "facts": [],
+  "latency_s": 0.39495412899850635,
+  "prompt_tokens": 331,
+  "output_tokens": 5
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-01-01|Server J runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server J",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2024-01-01"
+   }
+  ],
+  "latency_s": 0.6585672740002337,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Server J runs Python 3.1.": {
+  "facts": [
+   {
+    "subject": "Server J",
+    "attribute": "python_version",
+    "value": "3.1",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.5621362009987934,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2023-02-01|Server K runs Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-02-01"
+   }
+  ],
+  "latency_s": 0.4730787349999446,
+  "prompt_tokens": 327,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|Server K moved to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.48609342200143146,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|Server K moved to Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server K",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.51818468700003,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-02-01|Server L runs Python 3.12.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.12",
+    "context": "global",
+    "valid_from": "2025-02-01"
+   }
+  ],
+  "latency_s": 0.5392252589990676,
+  "prompt_tokens": 328,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2023-02-01|Audit dated 2023-02-01: Server L ran Python 3.8.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.8",
+    "context": "global",
+    "valid_from": "2023-02-01"
+   }
+  ],
+  "latency_s": 0.5741345040005399,
+  "prompt_tokens": 341,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2024-02-01|Server L moved to Python 3.10.": {
+  "facts": [
+   {
+    "subject": "Server L",
+    "attribute": "python_version",
+    "value": "3.10",
+    "context": "global",
+    "valid_from": "2024-02-01"
+   }
+  ],
+  "latency_s": 0.5411416010010726,
+  "prompt_tokens": 329,
+  "output_tokens": 75
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Server M is owned by Leela.": {
+  "facts": [
+   {
+    "subject": "Server M",
+    "attribute": "owner",
+    "value": "Leela",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.48785409099946264,
+  "prompt_tokens": 326,
+  "output_tokens": 71
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Server M is owned by Omar.": {
+  "facts": [
+   {
+    "subject": "Server M",
+    "attribute": "owner",
+    "value": "Omar",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.5440431810002337,
+  "prompt_tokens": 325,
+  "output_tokens": 70
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-01-01|Server N is in eu-north-1.": {
+  "facts": [
+   {
+    "subject": "Server N",
+    "attribute": "region",
+    "value": "eu-north-1",
+    "context": "global",
+    "valid_from": "2025-01-01"
+   }
+  ],
+  "latency_s": 0.7792469159994653,
+  "prompt_tokens": 328,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-06-01|Server N moved to eu-west-3.": {
+  "facts": [
+   {
+    "subject": "Server N",
+    "attribute": "region",
+    "value": "eu-west-3",
+    "context": "global",
+    "valid_from": "2025-06-01"
+   }
+  ],
+  "latency_s": 0.551224094000645,
+  "prompt_tokens": 328,
+  "output_tokens": 74
+ },
+ "gemini-3.5-flash-lite|f38a9731|2025-11-15|Server A was downgraded to Python 3.7 yesterday.": {
+  "facts": [
+   {
+    "subject": "Server A",
+    "attribute": "python_version",
+    "value": "3.7",
+    "context": "global",
+    "valid_from": "2025-11-14"
+   }
+  ],
+  "latency_s": 0.7627091989998007,
+  "prompt_tokens": 330,
+  "output_tokens": 74
+ }
+}

@@ -1,0 +1,2253 @@
+{
+ "part1": [
+  [
+   "R1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R1",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R2",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R3",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R4",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R5",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R5",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R6",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R6",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "R7",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "R7",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "M1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "M1",
+   "MODIFY",
+   "MODIFY"
+  ],
+  [
+   "M2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "M2",
+   "MODIFY",
+   "MODIFY"
+  ],
+  [
+   "M3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "M3",
+   "MODIFY",
+   "MODIFY"
+  ],
+  [
+   "M4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "M4",
+   "MODIFY",
+   "MODIFY"
+  ],
+  [
+   "M5",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "M5",
+   "MODIFY",
+   "MODIFY"
+  ],
+  [
+   "C1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "C1",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "C2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "C2",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "C3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "C3",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "C4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "C4",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "C5",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "C5",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "C5",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "H1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "H1",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "H2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "H2",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "H3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "H3",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "H4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "H4",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "H5",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "H5",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "W1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "W1",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "W2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "W2",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "W3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "W3",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "W4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "W4",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "D1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "D1",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "D2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "D2",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "D3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "D3",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "D4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "D4",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "A1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "A1",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "A2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "A2",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "A3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "A3",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "X1",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "X1",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "X2",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "X2",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "X2",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "X3",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "X3",
+   "COEXIST",
+   "COEXIST"
+  ],
+  [
+   "X3",
+   "REPLACE",
+   "REPLACE"
+  ],
+  [
+   "X4",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "X4",
+   "REJECT",
+   "REJECT"
+  ],
+  [
+   "X5",
+   "ADD",
+   "ADD"
+  ],
+  [
+   "X5",
+   "REPLACE",
+   "REPLACE"
+  ]
+ ],
+ "part2": [
+  [
+   "R1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R1",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R2",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R3",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R4",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R5",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R5",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R6",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R6",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "R7",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "R7",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "M1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "M1",
+   "MODIFY",
+   "MODIFY",
+   1
+  ],
+  [
+   "M2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "M2",
+   "MODIFY",
+   "MODIFY",
+   1
+  ],
+  [
+   "M3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "M3",
+   "MODIFY",
+   "MODIFY",
+   1
+  ],
+  [
+   "M4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "M4",
+   "MODIFY",
+   "MODIFY",
+   1
+  ],
+  [
+   "M5",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "M5",
+   "MODIFY",
+   "MODIFY",
+   1
+  ],
+  [
+   "C1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "C1",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "C2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "C2",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "C3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "C3",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "C4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "C4",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "C5",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "C5",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "C5",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "H1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "H1",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "H2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "H2",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "H3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "H3",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "H4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "H4",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "H5",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "H5",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "W1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "W1",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "W2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "W2",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "W3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "W3",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "W4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "W4",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "D1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "D1",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "D2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "D2",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "D3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "D3",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "D4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "D4",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "A1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "A1",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "A2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "A2",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "A3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "A3",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "HX1",
+   "NONE",
+   "ADD",
+   1
+  ],
+  [
+   "HX2",
+   "NONE",
+   "NONE",
+   0
+  ],
+  [
+   "X1",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "X1",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "X2",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "X2",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "X2",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "X3",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "X3",
+   "COEXIST",
+   "COEXIST",
+   1
+  ],
+  [
+   "X3",
+   "REPLACE",
+   "REPLACE",
+   1
+  ],
+  [
+   "X4",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "X4",
+   "REJECT",
+   "REJECT",
+   1
+  ],
+  [
+   "X5",
+   "ADD",
+   "ADD",
+   1
+  ],
+  [
+   "X5",
+   "REPLACE",
+   "REPLACE",
+   1
+  ]
+ ],
+ "tokens_per_scenario": {
+  "R1": [
+   657,
+   149
+  ],
+  "R2": [
+   654,
+   142
+  ],
+  "R3": [
+   656,
+   148
+  ],
+  "R4": [
+   659,
+   148
+  ],
+  "R5": [
+   652,
+   142
+  ],
+  "R6": [
+   653,
+   146
+  ],
+  "R7": [
+   654,
+   146
+  ],
+  "M1": [
+   660,
+   152
+  ],
+  "M2": [
+   656,
+   149
+  ],
+  "M3": [
+   657,
+   151
+  ],
+  "M4": [
+   658,
+   154
+  ],
+  "M5": [
+   656,
+   150
+  ],
+  "C1": [
+   662,
+   150
+  ],
+  "C2": [
+   662,
+   124
+  ],
+  "C3": [
+   664,
+   156
+  ],
+  "C4": [
+   657,
+   141
+  ],
+  "C5": [
+   994,
+   224
+  ],
+  "H1": [
+   670,
+   149
+  ],
+  "H2": [
+   663,
+   142
+  ],
+  "H3": [
+   672,
+   150
+  ],
+  "H4": [
+   669,
+   148
+  ],
+  "H5": [
+   668,
+   148
+  ],
+  "W1": [
+   655,
+   125
+  ],
+  "W2": [
+   652,
+   143
+  ],
+  "W3": [
+   652,
+   146
+  ],
+  "W4": [
+   656,
+   124
+  ],
+  "D1": [
+   657,
+   150
+  ],
+  "D2": [
+   649,
+   142
+  ],
+  "D3": [
+   657,
+   148
+  ],
+  "D4": [
+   653,
+   146
+  ],
+  "A1": [
+   659,
+   150
+  ],
+  "A2": [
+   652,
+   141
+  ],
+  "A3": [
+   659,
+   150
+  ],
+  "HX1": [
+   334,
+   68
+  ],
+  "HX2": [
+   331,
+   5
+  ],
+  "X1": [
+   655,
+   149
+  ],
+  "X2": [
+   985,
+   224
+  ],
+  "X3": [
+   998,
+   224
+  ],
+  "X4": [
+   651,
+   141
+  ],
+  "X5": [
+   656,
+   148
+  ]
+ },
+ "latencies_s": [
+  0.8623815449991525,
+  0.7455162309997831,
+  0.7549571609997656,
+  0.5401332289984566,
+  0.6872132729986333,
+  0.726466303000052,
+  0.6057977139989816,
+  0.7359851910005091,
+  0.8097591890000331,
+  1.1214202780010964,
+  0.6211406690017611,
+  0.5517888089998451,
+  0.6843648319991189,
+  0.6267684280010144,
+  0.5322678419997828,
+  0.5556532070004323,
+  0.5323621410007036,
+  0.566964009000003,
+  0.5423500619999686,
+  0.5170771150005748,
+  0.6404165999992983,
+  0.550209092998557,
+  0.5480294919998414,
+  0.6043857599997864,
+  0.5169070179999835,
+  0.5871064380007738,
+  0.6071596209985728,
+  0.5518600430004881,
+  0.5068353560000105,
+  0.5187428549998003,
+  0.5019427410006756,
+  0.5175701980006124,
+  0.5382733719998214,
+  0.7150091849998716,
+  0.7109363679992384,
+  0.7260815589997947,
+  0.6451268509990769,
+  0.5057030179996218,
+  0.5002396859999862,
+  0.5148568799995701,
+  0.46098146199983603,
+  0.5760999439989973,
+  0.5264107509992755,
+  0.5502163139990444,
+  0.514641316000052,
+  0.42068937399926654,
+  0.6024444290014799,
+  0.7238605290003761,
+  0.5821245890001592,
+  0.6991214950012363,
+  0.5296312659993418,
+  0.5212081910012785,
+  0.5970043760007684,
+  0.5102177150001808,
+  0.5376911500006827,
+  0.5364564719984628,
+  0.5098408449994167,
+  0.5235896980011603,
+  0.449631887000578,
+  0.6001521910002339,
+  0.7715340419999848,
+  0.492427683000642,
+  0.815551988000152,
+  0.4264150589988276,
+  0.4912431529992318,
+  0.5569376859984914,
+  0.5645944819989381,
+  0.8973620260003372,
+  0.39495412899850635,
+  0.6585672740002337,
+  0.5621362009987934,
+  0.4730787349999446,
+  0.48609342200143146,
+  0.51818468700003,
+  0.5392252589990676,
+  0.5741345040005399,
+  0.5411416010010726,
+  0.48785409099946264,
+  0.5440431810002337,
+  0.7792469159994653,
+  0.551224094000645
+ ],
+ "part3": [
+  {
+   "id": "R1",
+   "cat": "replace",
+   "question": "What Python version does Server B run? Answer as of 2025-12-01.",
+   "gold": "3.11",
+   "answers": {
+    "plain_rag": "Python 3.9",
+    "memorymesh": [
+     "3.11"
+    ],
+    "memorymesh_gold": [
+     "3.11"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     true
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R2",
+   "cat": "replace",
+   "question": "Who owns the Billing API? Answer as of 2025-12-01.",
+   "gold": "Karan",
+   "answers": {
+    "plain_rag": "Karan",
+    "memorymesh": [
+     "Karan"
+    ],
+    "memorymesh_gold": [
+     "Karan"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R3",
+   "cat": "replace",
+   "question": "What Redis version does Cache Cluster run? Answer as of 2025-12-01.",
+   "gold": "7.2",
+   "answers": {
+    "plain_rag": "Redis 7.2",
+    "memorymesh": [
+     "7.2"
+    ],
+    "memorymesh_gold": [
+     "7.2"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R4",
+   "cat": "replace",
+   "question": "Which region was Auth Service deployed in? Answer as of 2024-06-01.",
+   "gold": "ap-south-1",
+   "answers": {
+    "plain_rag": "ap-south-1",
+    "memorymesh": [
+     "ap-south-1"
+    ],
+    "memorymesh_gold": [
+     "ap-south-1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R5",
+   "cat": "replace",
+   "question": "How many replicas does Search Node have? Answer as of 2025-12-01.",
+   "gold": "8",
+   "answers": {
+    "plain_rag": "Based on the notes, Search Node has 8 replicas as of 2025-12-01.",
+    "memorymesh": [
+     "8"
+    ],
+    "memorymesh_gold": [
+     "8"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R6",
+   "cat": "replace",
+   "question": "What Node version does Payment Gateway run? Answer as of 2025-12-01.",
+   "gold": "20",
+   "answers": {
+    "plain_rag": "Node 20",
+    "memorymesh": [
+     "20"
+    ],
+    "memorymesh_gold": [
+     "20"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R7",
+   "cat": "weak_then_strong",
+   "question": "What Node version does Gateway Proxy run? Answer as of 2025-12-01.",
+   "gold": "22",
+   "answers": {
+    "plain_rag": "Node 22",
+    "memorymesh": [
+     "22"
+    ],
+    "memorymesh_gold": [
+     "22"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "M1",
+   "cat": "modify",
+   "question": "What Python version does Server C run? Answer as of 2025-12-01.",
+   "gold": "3.11.8",
+   "answers": {
+    "plain_rag": "Python 3.11.8",
+    "memorymesh": [
+     "3.11.8"
+    ],
+    "memorymesh_gold": [
+     "3.11.8"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "M2",
+   "cat": "modify",
+   "question": "What Postgres version does Reporting DB run? Answer as of 2025-12-01.",
+   "gold": "14.10",
+   "answers": {
+    "plain_rag": "Postgres 14.10",
+    "memorymesh": [
+     "14.10"
+    ],
+    "memorymesh_gold": [
+     "14.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "M3",
+   "cat": "modify",
+   "question": "What Node version does Web Frontend use? Answer as of 2025-12-01.",
+   "gold": "18.19.0",
+   "answers": {
+    "plain_rag": "Node 18.19.0",
+    "memorymesh": [
+     "18.19.0"
+    ],
+    "memorymesh_gold": [
+     "18.19.0"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "M4",
+   "cat": "modify",
+   "question": "What version is Mobile App on? Answer as of 2025-12-01.",
+   "gold": "2.4.1",
+   "answers": {
+    "plain_rag": "Based on the notes, as of 2025-08-01, the Mobile App is on version 2.4.1. There are no newer notes for the Mobile App.",
+    "memorymesh": [
+     "2.4.1"
+    ],
+    "memorymesh_gold": [
+     "2.4.1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "M5",
+   "cat": "modify",
+   "question": "What Java version did Batch Worker run? Answer as of 2024-09-01.",
+   "gold": "17",
+   "answers": {
+    "plain_rag": "Java 17",
+    "memorymesh": [
+     "17"
+    ],
+    "memorymesh_gold": [
+     "17"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "C1",
+   "cat": "coexist_ctx",
+   "question": "What Python version does Server D run in prod? Answer as of 2025-12-01.",
+   "gold": "3.10",
+   "answers": {
+    "plain_rag": "Python 3.10",
+    "memorymesh": [
+     "3.10"
+    ],
+    "memorymesh_gold": [
+     "3.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "C2",
+   "cat": "coexist_ctx",
+   "question": "Which region does Queue Service run in for staging? Answer as of 2025-12-01.",
+   "gold": "us-west-2",
+   "answers": {
+    "plain_rag": "us-west-2",
+    "memorymesh": [
+     "us-west-2"
+    ],
+    "memorymesh_gold": [
+     "us-west-2"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "C3",
+   "cat": "coexist_ctx",
+   "question": "What version of Log Shipper runs in prod? Answer as of 2025-12-01.",
+   "gold": "4.9",
+   "answers": {
+    "plain_rag": "Version 4.9.",
+    "memorymesh": [
+     "4.9"
+    ],
+    "memorymesh_gold": [
+     "4.9"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "C4",
+   "cat": "coexist_ctx",
+   "question": "Who owns Report Service in dev? Answer as of 2025-12-01.",
+   "gold": "Tara",
+   "answers": {
+    "plain_rag": "Tara",
+    "memorymesh": [
+     "Tara"
+    ],
+    "memorymesh_gold": [
+     "Tara"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "C5",
+   "cat": "coexist_ctx",
+   "question": "What Python version does Cron Box run in prod? Answer as of 2025-12-01.",
+   "gold": "3.10",
+   "answers": {
+    "plain_rag": "Python 3.10",
+    "memorymesh": [
+     "3.10"
+    ],
+    "memorymesh_gold": [
+     "3.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "H1",
+   "cat": "late_history",
+   "question": "What Python version did Server E run? Answer as of 2023-06-01.",
+   "gold": "3.8",
+   "answers": {
+    "plain_rag": "Not specified in the notes.",
+    "memorymesh": [
+     "3.8"
+    ],
+    "memorymesh_gold": [
+     "3.8"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "H2",
+   "cat": "late_history",
+   "question": "Who owned DNS Service? Answer as of 2023-01-01.",
+   "gold": "Nisha",
+   "answers": {
+    "plain_rag": "Nisha",
+    "memorymesh": [
+     "Nisha"
+    ],
+    "memorymesh_gold": [
+     "Nisha"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "H3",
+   "cat": "late_history",
+   "question": "What Go version was Build Agent on? Answer as of 2024-06-01.",
+   "gold": "1.19",
+   "answers": {
+    "plain_rag": "Go 1.19",
+    "memorymesh": [
+     "1.19"
+    ],
+    "memorymesh_gold": [
+     "1.19"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "H4",
+   "cat": "late_history",
+   "question": "Which region was Edge Proxy in? Answer as of 2024-01-01.",
+   "gold": "eu-central-1",
+   "answers": {
+    "plain_rag": "eu-central-1",
+    "memorymesh": [
+     "eu-central-1"
+    ],
+    "memorymesh_gold": [
+     "eu-central-1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "H5",
+   "cat": "late_history",
+   "question": "What Python version did Scheduler run? Answer as of 2024-06-01.",
+   "gold": "3.10",
+   "answers": {
+    "plain_rag": "Python 3.10",
+    "memorymesh": [
+     "3.10"
+    ],
+    "memorymesh_gold": [
+     "3.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "W1",
+   "cat": "reject_weak",
+   "question": "What Python version does Server F run? Answer as of 2025-12-01.",
+   "gold": "3.12",
+   "answers": {
+    "plain_rag": "Based on the notes, Server F runs Python 3.7 (forum-post on 2025-06-01) and Python 3.12 (runbook on 2025-01-01).",
+    "memorymesh": [
+     "3.12"
+    ],
+    "memorymesh_gold": [
+     "3.12"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     true
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "W2",
+   "cat": "reject_weak",
+   "question": "Who owns Ticketing System? Answer as of 2025-12-01.",
+   "gold": "Anita",
+   "answers": {
+    "plain_rag": "Rohan",
+    "memorymesh": [
+     "Anita"
+    ],
+    "memorymesh_gold": [
+     "Anita"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     true
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "W3",
+   "cat": "reject_weak",
+   "question": "What Postgres version does Metrics DB run? Answer as of 2025-12-01.",
+   "gold": "15",
+   "answers": {
+    "plain_rag": "Based on the notes, Metrics DB runs Postgres 15 (from the 2025-01-01 runbook).",
+    "memorymesh": [
+     "15"
+    ],
+    "memorymesh_gold": [
+     "15"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "W4",
+   "cat": "reject_weak",
+   "question": "Which region is Mail Relay in? Answer as of 2025-12-01.",
+   "gold": "us-east-2",
+   "answers": {
+    "plain_rag": "Based on the notes, Mail Relay is in us-east-2 (and a rumor states sa-east-1).",
+    "memorymesh": [
+     "us-east-2"
+    ],
+    "memorymesh_gold": [
+     "us-east-2"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     true
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "D1",
+   "cat": "reject_dup",
+   "question": "What Python version does Server G run? Answer as of 2025-12-01.",
+   "gold": "3.11",
+   "answers": {
+    "plain_rag": "Python 3.11",
+    "memorymesh": [
+     "3.11"
+    ],
+    "memorymesh_gold": [
+     "3.11"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "D2",
+   "cat": "reject_dup",
+   "question": "Who owns Wiki Service? Answer as of 2025-12-01.",
+   "gold": "Farah",
+   "answers": {
+    "plain_rag": "Farah",
+    "memorymesh": [
+     "Farah"
+    ],
+    "memorymesh_gold": [
+     "Farah"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "D3",
+   "cat": "reject_dup",
+   "question": "Which region is Notification Service deployed in? Answer as of 2025-12-01.",
+   "gold": "ap-south-1",
+   "answers": {
+    "plain_rag": "ap-south-1",
+    "memorymesh": [
+     "ap-south-1"
+    ],
+    "memorymesh_gold": [
+     "ap-south-1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "D4",
+   "cat": "reject_dup",
+   "question": "What Postgres version does Payments DB run? Answer as of 2025-12-01.",
+   "gold": "16",
+   "answers": {
+    "plain_rag": "Postgres 16",
+    "memorymesh": [
+     "16"
+    ],
+    "memorymesh_gold": [
+     "16"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "A1",
+   "cat": "alias",
+   "question": "What Python version does Server H run? Answer as of 2025-12-01.",
+   "gold": "3.12",
+   "answers": {
+    "plain_rag": "Unknown (no notes for Server H).",
+    "memorymesh": [
+     "3.12"
+    ],
+    "memorymesh_gold": [
+     "3.12"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "A2",
+   "cat": "alias",
+   "question": "Who owns Billing Service? Answer as of 2025-12-01.",
+   "gold": "Sara",
+   "answers": {
+    "plain_rag": "Sara",
+    "memorymesh": [
+     "Sara"
+    ],
+    "memorymesh_gold": [
+     "Sara"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "A3",
+   "cat": "alias",
+   "question": "Which region is Key Value Store deployed in? Answer as of 2025-12-01.",
+   "gold": "us-east-1",
+   "answers": {
+    "plain_rag": "us-east-1",
+    "memorymesh": [
+     "us-east-1"
+    ],
+    "memorymesh_gold": [
+     "us-east-1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "X1",
+   "cat": "not_refinement",
+   "question": "What Python version does Server J run? Answer as of 2025-12-01.",
+   "gold": "3.1",
+   "answers": {
+    "plain_rag": "Python 3.1",
+    "memorymesh": [
+     "3.1"
+    ],
+    "memorymesh_gold": [
+     "3.1"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "X2",
+   "cat": "chain",
+   "question": "What Python version did Server K run? Answer as of 2024-08-01.",
+   "gold": "3.10",
+   "answers": {
+    "plain_rag": "Python 3.10",
+    "memorymesh": [
+     "3.10"
+    ],
+    "memorymesh_gold": [
+     "3.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "X3",
+   "cat": "out_of_order",
+   "question": "What Python version did Server L run? Answer as of 2024-08-01.",
+   "gold": "3.10",
+   "answers": {
+    "plain_rag": "As of 2024-08-01, there is no mention in the notes of Server L running Python (the note for Server L is dated 2025-02-01).",
+    "memorymesh": [
+     "3.10"
+    ],
+    "memorymesh_gold": [
+     "3.10"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "X4",
+   "cat": "borderline_reject",
+   "question": "Who owns Server M? Answer as of 2025-12-01.",
+   "gold": "Leela",
+   "answers": {
+    "plain_rag": "Based on the notes, Server M is owned by Omar (as of 2025-06-01).",
+    "memorymesh": [
+     "Leela"
+    ],
+    "memorymesh_gold": [
+     "Leela"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     false,
+     true
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "X5",
+   "cat": "borderline_replace",
+   "question": "Which region is Server N in? Answer as of 2025-12-01.",
+   "gold": "eu-west-3",
+   "answers": {
+    "plain_rag": "eu-west-3",
+    "memorymesh": [
+     "eu-west-3"
+    ],
+    "memorymesh_gold": [
+     "eu-west-3"
+    ]
+   },
+   "graded": {
+    "plain_rag": [
+     true,
+     false
+    ],
+    "memorymesh": [
+     true,
+     false
+    ],
+    "memorymesh_gold": [
+     true,
+     false
+    ]
+   }
+  }
+ ],
+ "part3_tally": {
+  "plain_rag": {
+   "n": 38,
+   "correct": 30,
+   "stale": 5
+  },
+  "memorymesh": {
+   "n": 38,
+   "correct": 38,
+   "stale": 0
+  },
+  "memorymesh_gold": {
+   "n": 38,
+   "correct": 38,
+   "stale": 0
+  }
+ }
+}
