@@ -14,15 +14,15 @@ Team knowledge goes stale. A wiki says "Server A runs Python 3.10", Slack later 
 
 **1. Ingest & decision log** — Loading the 9-note demo story exercises all five verdicts (`ADD`, `REPLACE`, `MODIFY`, `COEXIST`, `REJECT`) with exact score comparisons.
 
-![Tab 1: Ingest and decision log](assets/tab1_decision_log.jpg)
+![Tab 1: Ingest and decision log](assets/tab1_decision_log.png)
 
 **2. As-of lookup & temporal memory graph** — Querying `Server A` on `2025-11-01` shows the three active facts and colour-coded active (green) vs historical (grey) intervals.
 
-![Tab 2: As-of lookup and temporal graph](assets/tab2_memory_graph.jpg)
+![Tab 2: As-of lookup and temporal graph](assets/tab2_memory_graph.png)
 
 **3. Plain RAG vs MemoryMesh** — On `2025-08-15`, Plain RAG falls for the stale `old-wiki-page` (`Python 3.8`), while MemoryMesh rejects the weak source and returns `Python 3.12 [slack]`.
 
-![Tab 3: Plain RAG vs MemoryMesh comparison](assets/tab3_rag_vs_memorymesh.jpg)
+![Tab 3: Plain RAG vs MemoryMesh comparison](assets/tab3_rag_vs_memorymesh.png)
 
 ## How it works
 
